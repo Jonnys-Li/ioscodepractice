@@ -1,0 +1,6 @@
+framework module Pods_CaiPiao {
+  umbrella header "Pods-CaiPiao-umbrella.h"
+
+  export *
+  module * { export * }
+}

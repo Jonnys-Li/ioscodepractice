@@ -1,0 +1,4 @@
+${PODS_ROOT}/Target Support Files/Pods-OC/Pods-OC-frameworks.sh
+${BUILT_PRODUCTS_DIR}/FMDB/FMDB.framework
+${BUILT_PRODUCTS_DIR}/LKDBHelper/LKDBHelper.framework
+${BUILT_PRODUCTS_DIR}/Masonry/Masonry.framework

@@ -1,0 +1,6 @@
+framework module Pods_TableViewPure {
+  umbrella header "Pods-TableViewPure-umbrella.h"
+
+  export *
+  module * { export * }
+}

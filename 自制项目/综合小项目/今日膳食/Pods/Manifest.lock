@@ -1,0 +1,20 @@
+PODS:
+  - CHTCollectionViewWaterfallLayout/ObjC (0.9.10)
+  - Masonry (1.1.0)
+
+DEPENDENCIES:
+  - CHTCollectionViewWaterfallLayout/ObjC
+  - Masonry
+
+SPEC REPOS:
+  trunk:
+    - CHTCollectionViewWaterfallLayout
+    - Masonry
+
+SPEC CHECKSUMS:
+  CHTCollectionViewWaterfallLayout: b989a459788d7657ac010e03bc0f7eedca95a420
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+
+PODFILE CHECKSUM: af6e684ff3b94a0e493075b2e7c2d3663784fa7c
+
+COCOAPODS: 1.16.2

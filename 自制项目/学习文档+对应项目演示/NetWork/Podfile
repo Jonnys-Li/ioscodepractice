@@ -1,0 +1,30 @@
+# Uncomment the next line to define a global platform for your project
+# platform :ios, '11.0'
+
+target 'NetWork' do
+  # 必须使用这个指令来保证 Objective-C 项目正常引用
+  use_frameworks!
+
+  # 1. 数据持久化：FMDB (对 SQLite 的封装)
+  pod 'FMDB'
+
+  # 2. 网络编程：AFNetworking (ObjC 最主流的网络库)
+  pod 'AFNetworking'
+
+  # 3. 额外建议：JSON 转模型工具（网络开发必备）
+  pod 'MJExtension'
+pod 'Masonry'
+  pod'CHTCollectionViewWaterfallLayout/ObjC'
+  pod 'SDWebImage'
+
+end
+# 2. 修复刚才那个 libarclite 报错的代码加在这里
+post_install do |installer|
+  installer.generated_projects.each do |project|
+    project.targets.each do |target|
+      target.build_configurations.each do |config|
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '12.0'
+      end
+    end
+  end
+end

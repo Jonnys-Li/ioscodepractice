@@ -1,0 +1,39 @@
+platform :ios, '13.0'
+
+target 'NewsDayly' do
+  use_frameworks!
+  
+  # 抑制所有 Pod 的警告
+  inhibit_all_warnings!
+
+  pod 'AFNetworking'      # 网络请求
+  pod 'SDWebImage'        # 异步图片加载
+  pod 'YYModel'           # JSON转模型
+  pod 'Masonry'           # 代码布局
+  pod 'MJRefresh'         # 上拉加载下拉刷新
+end
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      # 1. 解决部署版本过低的问题 (将所有 Pod 设置为 iOS 12.0)
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '12.0'
+      
+      # 2. 解决 YYModel 的注释和原型声明警告
+      config.build_settings['CLANG_WARN_DOCUMENTATION_COMMENTS'] = 'NO'
+      config.build_settings['CLANG_WARN_STRICT_PROTOTYPES'] = 'NO'
+      config.build_settings['CLANG_WARN_BLOCK_IT_NO_PROTOTYPE'] = 'NO'
+      
+      # 3. 抑制 AFNetworking 和 Masonry 的特定警告
+      config.build_settings['CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER'] = 'NO'
+      config.build_settings['CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS'] = 'NO'
+      config.build_settings['GCC_WARN_ABOUT_DEPRECATED_FUNCTIONS'] = 'NO'
+      config.build_settings['CLANG_WARN__DUPLICATE_METHOD_MATCH'] = 'NO'
+      
+      # 4. 添加编译器标志来抑制 noescape 相关警告
+      other_cflags = config.build_settings['OTHER_CFLAGS'] || '$(inherited)'
+      unless other_cflags.include?('-Wno-objc-method-access')
+        config.build_settings['OTHER_CFLAGS'] = "#{other_cflags} -Wno-objc-method-access"
+      end
+    end
+  end
+end

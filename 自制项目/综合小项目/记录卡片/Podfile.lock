@@ -1,0 +1,30 @@
+PODS:
+  - FMDB (2.7.12):
+    - FMDB/standard (= 2.7.12)
+  - FMDB/Core (2.7.12)
+  - FMDB/standard (2.7.12):
+    - FMDB/Core
+  - LKDBHelper (2.7.3):
+    - LKDBHelper/standard (= 2.7.3)
+  - LKDBHelper/standard (2.7.3):
+    - FMDB
+  - Masonry (1.1.0)
+
+DEPENDENCIES:
+  - LKDBHelper
+  - Masonry
+
+SPEC REPOS:
+  trunk:
+    - FMDB
+    - LKDBHelper
+    - Masonry
+
+SPEC CHECKSUMS:
+  FMDB: 728731dd336af3936ce00f91d9d8495f5718a0e6
+  LKDBHelper: 4957629271ef8f05f6d57f29153a8602c2288ac7
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+
+PODFILE CHECKSUM: d267ed1a74ce0c718627ecc71a55dc189b584831
+
+COCOAPODS: 1.16.2

@@ -1,0 +1,4 @@
+${PODS_ROOT}/Target Support Files/Pods-FlowLayOut/Pods-FlowLayOut-frameworks.sh
+${BUILT_PRODUCTS_DIR}/CHTCollectionViewWaterfallLayout/CHTCollectionViewWaterfallLayout.framework
+${BUILT_PRODUCTS_DIR}/Masonry/Masonry.framework
+${BUILT_PRODUCTS_DIR}/SDWebImage/SDWebImage.framework

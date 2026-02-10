@@ -1,0 +1,34 @@
+{
+  "data": [
+    {
+      "title": "苹果发布新款 iPhone 15 Pro Max",
+      "source": "科技日报",
+      "pic_url": "https://loremflickr.com/300/200/movie",
+      "comments": 1250
+    },
+    {
+      "title": "人工智能助力医疗诊断新突破",
+      "source": "健康时报",
+      "pic_url": "https://loremflickr.com/300/200/movie",
+      "comments": 856
+    },
+    {
+      "title": "新能源汽车市场持续增长",
+      "source": "财经周刊",
+      "pic_url": "https://loremflickr.com/300/200/movie",
+      "comments": 2341
+    },
+    {
+      "title": "2026 年春节档电影票房创新高",
+      "source": "娱乐资讯",
+      "pic_url": "https://loremflickr.com/300/200/movie",
+      "comments": 567
+    },
+    {
+      "title": "中国航天再创佳绩，成功发射新卫星",
+      "source": "新华社",
+      "pic_url": "https://loremflickr.com/300/200/movie",
+      "comments": 1890
+    }
+  ]
+}
